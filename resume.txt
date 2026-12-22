@@ -1,0 +1,25 @@
+Somchai Jaidee
+Bangkok, Thailand | somchai.test@example.com | 080-000-0000
+
+SUMMARY
+I am a hard working person who wants to get a job in IT.
+
+EXPERIENCE
+IT Intern, Example Tech Co., Ltd. (Jun 2025 - Oct 2025)
+- Helped fix computers
+- Worked on a website
+- Did other tasks as assigned
+
+EDUCATION
+B.Sc. Computer Science, Example University (2022 - 2026)
+GPA: 3.10
+
+PROJECTS
+Library System
+- Made a program for borrowing books using Python
+
+SKILLS
+Python, HTML, CSS, SQL, Microsoft Office, teamwork
+
+LANGUAGES
+Thai (native), English (fair)
